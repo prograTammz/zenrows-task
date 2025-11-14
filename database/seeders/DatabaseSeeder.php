@@ -19,5 +19,10 @@ class DatabaseSeeder extends Seeder
             'name' => 'Test User',
             'email' => 'test@example.com',
         ]);
+        // Call OriginSeeder and DestinationSeeder
+        $this->call([
+            OriginSeeder::class,
+            DestinationSeeder::class,
+        ]);
     }
 }

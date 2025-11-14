@@ -17,3 +17,16 @@ export interface User {
     created_at: string;
     updated_at: string;
 }
+
+export interface Integration {
+    id: number | string;
+    name: string;
+    image: string;
+    description?: string;
+}
+
+export interface Configuration {
+    id: number | string;
+    origin_id: number | string;
+    destination_id: number | string;
+}
